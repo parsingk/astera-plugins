@@ -1,8 +1,9 @@
 {
   "schemaVersion": 1,
-  "sequence": 1,
-  "expires": "2027-01-01T00:00:00Z",
+  "sequence": 2,
+  "expires": "2027-03-02T04:22:17Z",
   "publishers": [],
   "plugins": [],
-  "revoked": []
+  "revoked": [],
+  "generatedAt": "2026-12-02T04:22:17Z"
 }

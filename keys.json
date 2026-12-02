@@ -1,0 +1,7 @@
+{
+  "schemaVersion": 1,
+  "version": 1,
+  "expires": "2027-12-01T00:00:00Z",
+  "minIndexSequence": 1,
+  "catalogKeys": [{ "id": "catalog-2026", "publicKey": "MCowBQYDK2VwAyEAt+HCZ3vI1MQcPWUM81lu8532O4c4C5j7Eg02fKZfHCQ=" }]
+}

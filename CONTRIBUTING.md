@@ -15,3 +15,10 @@
 
 [docs/plugin-registry.md](https://github.com/parsingk/astera/blob/main/docs/plugin-registry.md) says how the index is
 read, signed and revoked.
+
+## For maintainers
+
+After every signing run, and right after signing a revocation, refresh the plugin pages on astera.run from the new index:
+a snapshot with `astera plugins registry-snapshot`, then build, check and push the site as
+[astera-web's README](https://github.com/parsingk/astera-web#plugin-pages) says. Until then the site shows the previous
+index; a page past its index's expiry hides its install steps by itself.

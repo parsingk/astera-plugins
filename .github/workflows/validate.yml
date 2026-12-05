@@ -22,7 +22,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: parsingk/astera
-          ref: '997e3811232f99a1470550acfee9b789b9a84b90'
+          ref: '4e0b3215a6ff0d68ea9c5d82069ce492024b92c1'
           path: tooling
           persist-credentials: false
       - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0

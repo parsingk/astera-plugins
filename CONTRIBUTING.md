@@ -14,7 +14,25 @@
 5. A maintainer reviews, merges, and runs the signing workflow. Astera shows the new index on its next refresh.
 
 [docs/plugin-registry.md](https://github.com/parsingk/astera/blob/main/docs/plugin-registry.md) says how the index is
-read, signed and revoked.
+read, signed and revoked. [PUBLISHERS.md](PUBLISHERS.md) says how a publisher registers, which names it may use, how a
+plugin moves to another publisher, and when a plugin is marked deprecated.
+
+## Review times
+
+A maintainer gives a first reply within 7 days to a submission, a new version that asks for more (a permission, a
+trust level, a network address), a publisher change and a deprecation, on a best effort basis by a small team. A
+security report is answered within a week, as [SECURITY.md](SECURITY.md) says.
+
+What a maintainer reads by hand, whatever the check says: every first submission and new publisher, every version that
+asks for more than the one before it, every `trusted` plugin (it runs native code with the person's rights), a change of
+publisher, and setting, changing or clearing a deprecation.
+
+## Who supports a plugin
+
+- **Official plugins** (marked official, published by Astera) are supported by Astera's maintainers. Report a problem
+  in the [Astera repository](https://github.com/parsingk/astera/issues).
+- **Community plugins** are supported by their publisher, at the entry's `issuesUrl`. The catalog's maintainers review
+  listings and revoke a harmful version; they do not fix a community plugin.
 
 ## For maintainers
 

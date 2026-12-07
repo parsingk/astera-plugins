@@ -2,6 +2,9 @@ name: Report a listed plugin
 description: Tell the maintainers a listed version misbehaves, so it can be revoked. Report a security problem privately instead (SECURITY.md).
 labels: [report]
 body:
+  - type: markdown
+    attributes:
+      value: This issue is public. Do not paste a token, a secret or a whole log here; report a security problem privately (SECURITY.md).
   - type: input
     id: id
     attributes:

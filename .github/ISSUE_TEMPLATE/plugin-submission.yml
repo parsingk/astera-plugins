@@ -2,6 +2,9 @@ name: Plugin submission
 description: Ask for a plugin, or a new version of one, to be listed
 labels: [submission]
 body:
+  - type: markdown
+    attributes:
+      value: This issue is public. Do not paste a token, a secret or a whole log here; report a security problem privately (SECURITY.md).
   - type: input
     id: id
     attributes:

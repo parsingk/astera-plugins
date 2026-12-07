@@ -4,7 +4,8 @@ Astera's official plugin catalog. Astera reads it with no setup from
 `https://parsingk.github.io/astera-plugins/index.json`, checks its signature with the root keys built into the app, and
 installs from it only the exact bytes the index names.
 
-- **Submit a plugin:** [CONTRIBUTING.md](CONTRIBUTING.md).
+- **Submit a plugin:** [CONTRIBUTING.md](CONTRIBUTING.md). Publishers, names, transfers and deprecation:
+  [PUBLISHERS.md](PUBLISHERS.md).
 - **Report a listed plugin:** open a "Report a listed plugin" issue, or report a security problem privately as
   [SECURITY.md](SECURITY.md) says.
 - **How the catalog is read, signed and revoked:**

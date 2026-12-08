@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "sequence": 4,
-  "expires": "2027-03-08T03:39:32Z",
+  "sequence": 5,
+  "expires": "2027-06-06T11:47:35Z",
   "publishers": [
     {
       "id": "astera",
@@ -393,5 +393,5 @@
     }
   ],
   "revoked": [],
-  "generatedAt": "2026-12-08T03:39:32Z"
+  "generatedAt": "2026-12-08T11:47:35Z"
 }

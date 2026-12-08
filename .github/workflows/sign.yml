@@ -61,7 +61,8 @@ jobs:
           git show "$GITHUB_SHA:index.json" > "$RUNNER_TEMP/reviewed.json"
           previous=()
           if [ "$FOUND" = true ]; then previous=(--previous ../deployed/index.json); fi
-          node ../tooling/out/main/cli.js --human plugins registry-stamp --path index.json "${previous[@]}"
+          # 180 days, the most the official catalog may say, so it is signed about twice a year
+          node ../tooling/out/main/cli.js --human plugins registry-stamp --path index.json --days 180 "${previous[@]}"
       - name: Sign
         working-directory: registry
         env:

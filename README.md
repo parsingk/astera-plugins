@@ -23,6 +23,8 @@ installs from it only the exact bytes the index names.
   `sequence`, `generatedAt` and `expires`, refuses anything else that differs from the reviewed commit, signs, commits
   and deploys.
 - `.github/workflows/pages.yml`: publishes `index.json`, `keys.json` and their signatures, nothing else.
+- `.github/workflows/expiry-reminder.yml`: once a day, opens an issue 30 days before `index.json` or `keys.json`
+  expires. It holds no secret and runs no Astera tooling.
 
 Pull requests change plugins, versions, `revoked` and `publishers`; they leave `sequence`, `generatedAt` and `expires`
 as they are, and the check refuses one that changes them.

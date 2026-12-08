@@ -1,0 +1,48 @@
+# Opens an issue 30 days before index.json or keys.json stops being good to install from, so the maintainer signs a
+# fresh one in time: Astera installs nothing from an expired index or key list. Reads the two files on main once a day;
+# runs no Astera tooling and holds no secret. One issue per file and expiry date: it is not opened again while open.
+name: expiry-reminder
+on:
+  schedule:
+    - cron: '17 3 * * *'
+  workflow_dispatch:
+permissions: {}
+jobs:
+  remind:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      issues: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+          persist-credentials: false
+      - name: Open an issue for what expires within 30 days
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          now=$(date -u +%s)
+          for f in index.json keys.json; do
+            expires=$(jq -r '.expires' "$f")
+            left=$(( ($(date -u -d "$expires" +%s) - now) / 86400 ))
+            echo "$f expires $expires, in $left days"
+            [ "$left" -le 30 ] || continue
+            title="$f expires on ${expires%%T*}"
+            if gh issue list --state open --limit 200 --json title --jq '.[].title' | grep -Fxq "$title"; then
+              echo "already open: $title"
+              continue
+            fi
+            if [ "$f" = index.json ]; then
+              what='Run the sign workflow on main (Actions, sign, Run workflow). It stamps a fresh sequence and an expiry 180 days ahead, signs, commits and deploys.'
+            else
+              what='Renew keys.json with an offline root key: raise its version and expires, set minIndexSequence to the current sequence, sign it with astera plugins registry-keys-sign, and merge it with its signature before the next signing run.'
+            fi
+            gh issue create --title "$title" --body "$f stops being good to install from on $expires ($left days from now). Astera installs nothing from an expired one.
+
+          $what
+
+          How the catalog is signed: https://github.com/parsingk/astera/blob/main/docs/plugin-registry.md"
+          done

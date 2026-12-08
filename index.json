@@ -29,8 +29,8 @@
       "official": true,
       "description": "Browse MySQL, PostgreSQL and Redis from your own connection profiles, run statements in a read-only transaction, approve the writes you mean, and save a masked summary for an agent.",
       "license": "Apache-2.0",
-      "sourceUrl": "https://github.com/parsingk/Astera/tree/plugin-database-explorer-v0.1.0/plugins/database-explorer",
-      "docsUrl": "https://github.com/parsingk/Astera/blob/plugin-database-explorer-v0.1.0/plugins/database-explorer/README.md",
+      "sourceUrl": "https://github.com/parsingk/Astera/tree/plugin-database-explorer-v0.1.1/plugins/database-explorer",
+      "docsUrl": "https://github.com/parsingk/Astera/blob/plugin-database-explorer-v0.1.1/plugins/database-explorer/README.md",
       "versions": [
         {
           "version": "0.1.0",
@@ -45,8 +45,23 @@
             "panels.register",
             "workspace.read"
           ]
+        },
+        {
+          "version": "0.1.1",
+          "asteraRange": ">=1.5.7",
+          "artifactUrl": "https://github.com/parsingk/Astera/releases/download/plugin-database-explorer-v0.1.1/database-explorer-0.1.1.tgz",
+          "sha256": "bdf22bfbbdb79682c51f16b167bdf0fac1a5e405b4a0bd133f28c779dd48e9db",
+          "sizeBytes": 1555505,
+          "permissions": [
+            "commands.register",
+            "files.read",
+            "files.write",
+            "panels.register",
+            "workspace.read"
+          ]
         }
-      ]
+      ],
+      "icon": "database"
     },
     {
       "id": "@astera-app/docker-explorer",
@@ -57,8 +72,8 @@
       "official": true,
       "description": "See this computer's Docker containers, images, Compose projects, logs and stats, and start, stop or restart them, or run Compose up and down, after you approve the exact command.",
       "license": "Apache-2.0",
-      "sourceUrl": "https://github.com/parsingk/Astera/tree/plugin-docker-explorer-v0.1.0/plugins/docker-explorer",
-      "docsUrl": "https://github.com/parsingk/Astera/blob/plugin-docker-explorer-v0.1.0/plugins/docker-explorer/README.md",
+      "sourceUrl": "https://github.com/parsingk/Astera/tree/plugin-docker-explorer-v0.1.1/plugins/docker-explorer",
+      "docsUrl": "https://github.com/parsingk/Astera/blob/plugin-docker-explorer-v0.1.1/plugins/docker-explorer/README.md",
       "versions": [
         {
           "version": "0.1.0",
@@ -71,8 +86,21 @@
             "panels.register",
             "workspace.read"
           ]
+        },
+        {
+          "version": "0.1.1",
+          "asteraRange": ">=1.5.7",
+          "artifactUrl": "https://github.com/parsingk/Astera/releases/download/plugin-docker-explorer-v0.1.1/docker-explorer-0.1.1.tgz",
+          "sha256": "6c6f007c6d3ab9fc2abb4af4efeb3fe2424c5cb330996dc4af785dbfe6a3e6e9",
+          "sizeBytes": 63763,
+          "permissions": [
+            "commands.register",
+            "panels.register",
+            "workspace.read"
+          ]
         }
-      ]
+      ],
+      "icon": "container"
     },
     {
       "id": "@astera-app/gitlab-integration",
@@ -83,8 +111,8 @@
       "official": true,
       "description": "Issues from gitlab.com or your own GitLab as Job proposals and a job source, a completion check on the pipeline GitLab ran for the Task's commit, and agent tools for issues, merge requests, pipelines and job logs.",
       "license": "Apache-2.0",
-      "sourceUrl": "https://github.com/parsingk/Astera/tree/plugin-gitlab-integration-v0.1.0/plugins/gitlab-integration",
-      "docsUrl": "https://github.com/parsingk/Astera/blob/plugin-gitlab-integration-v0.1.0/plugins/gitlab-integration/README.md",
+      "sourceUrl": "https://github.com/parsingk/Astera/tree/plugin-gitlab-integration-v0.1.1/plugins/gitlab-integration",
+      "docsUrl": "https://github.com/parsingk/Astera/blob/plugin-gitlab-integration-v0.1.1/plugins/gitlab-integration/README.md",
       "versions": [
         {
           "version": "0.1.0",
@@ -99,8 +127,23 @@
             "panels.register",
             "workspace.read"
           ]
+        },
+        {
+          "version": "0.1.1",
+          "asteraRange": ">=1.5.7",
+          "artifactUrl": "https://github.com/parsingk/Astera/releases/download/plugin-gitlab-integration-v0.1.1/gitlab-integration-0.1.1.tgz",
+          "sha256": "962d5c79a75d1b4c16bdde85dd64b577d55dff55e1e923e5c5cbd0bfdbcbf234",
+          "sizeBytes": 56758,
+          "permissions": [
+            "commands.register",
+            "jobs.read",
+            "network.request",
+            "panels.register",
+            "workspace.read"
+          ]
         }
-      ]
+      ],
+      "icon": "git-merge"
     },
     {
       "id": "@astera-app/http-client",
@@ -111,8 +154,8 @@
       "official": true,
       "description": "Compose and send HTTP requests from Astera through its network broker, with environments, history and collections kept per project and credentials masked.",
       "license": "Apache-2.0",
-      "sourceUrl": "https://github.com/parsingk/Astera/tree/plugin-http-client-v0.2.0/plugins/http-client",
-      "docsUrl": "https://github.com/parsingk/Astera/blob/plugin-http-client-v0.2.0/plugins/http-client/README.md",
+      "sourceUrl": "https://github.com/parsingk/Astera/tree/plugin-http-client-v0.2.1/plugins/http-client",
+      "docsUrl": "https://github.com/parsingk/Astera/blob/plugin-http-client-v0.2.1/plugins/http-client/README.md",
       "versions": [
         {
           "version": "0.2.0",
@@ -128,8 +171,24 @@
             "panels.register",
             "workspace.read"
           ]
+        },
+        {
+          "version": "0.2.1",
+          "asteraRange": ">=1.5.7",
+          "artifactUrl": "https://github.com/parsingk/Astera/releases/download/plugin-http-client-v0.2.1/http-client-0.2.1.tgz",
+          "sha256": "9ead2e8151e28c1ba706912ccb99319f5d2874ffcbe188bcccd6f75b4a0f55a3",
+          "sizeBytes": 72974,
+          "permissions": [
+            "commands.register",
+            "files.read",
+            "files.write",
+            "network.request",
+            "panels.register",
+            "workspace.read"
+          ]
         }
-      ]
+      ],
+      "icon": "globe"
     },
     {
       "id": "@astera-app/jira-integration",
@@ -140,8 +199,8 @@
       "official": true,
       "description": "Jira Cloud issues as Job proposals and a job source, a report back to the issue when a Job made from it ends, sent only when you press, and agent tools to read issues and to comment on or move one on your card.",
       "license": "Apache-2.0",
-      "sourceUrl": "https://github.com/parsingk/Astera/tree/plugin-jira-integration-v0.1.0/plugins/jira-integration",
-      "docsUrl": "https://github.com/parsingk/Astera/blob/plugin-jira-integration-v0.1.0/plugins/jira-integration/README.md",
+      "sourceUrl": "https://github.com/parsingk/Astera/tree/plugin-jira-integration-v0.1.1/plugins/jira-integration",
+      "docsUrl": "https://github.com/parsingk/Astera/blob/plugin-jira-integration-v0.1.1/plugins/jira-integration/README.md",
       "versions": [
         {
           "version": "0.1.0",
@@ -158,8 +217,25 @@
             "panels.register",
             "workspace.read"
           ]
+        },
+        {
+          "version": "0.1.1",
+          "asteraRange": ">=1.5.7",
+          "artifactUrl": "https://github.com/parsingk/Astera/releases/download/plugin-jira-integration-v0.1.1/jira-integration-0.1.1.tgz",
+          "sha256": "956dbbb0b320d30bb5da024b38e993e4150ab72ea9cbb26078b39949c0049fea",
+          "sizeBytes": 65370,
+          "permissions": [
+            "commands.register",
+            "jobs.read",
+            "runs.read",
+            "tasks.read",
+            "network.request",
+            "panels.register",
+            "workspace.read"
+          ]
         }
-      ]
+      ],
+      "icon": "ticket"
     },
     {
       "id": "@astera-app/mermaid-editor",
@@ -170,8 +246,8 @@
       "official": true,
       "description": "Edit Mermaid diagrams in .mmd, .mermaid and Markdown files with a live preview, and export them as SVG.",
       "license": "Apache-2.0",
-      "sourceUrl": "https://github.com/parsingk/Astera/tree/plugin-mermaid-editor-v0.2.0/plugins/mermaid-editor",
-      "docsUrl": "https://github.com/parsingk/Astera/blob/plugin-mermaid-editor-v0.2.0/plugins/mermaid-editor/README.md",
+      "sourceUrl": "https://github.com/parsingk/Astera/tree/plugin-mermaid-editor-v0.2.1/plugins/mermaid-editor",
+      "docsUrl": "https://github.com/parsingk/Astera/blob/plugin-mermaid-editor-v0.2.1/plugins/mermaid-editor/README.md",
       "versions": [
         {
           "version": "0.1.0",
@@ -198,8 +274,22 @@
             "files.write",
             "panels.register"
           ]
+        },
+        {
+          "version": "0.2.1",
+          "asteraRange": ">=1.5.7",
+          "artifactUrl": "https://github.com/parsingk/Astera/releases/download/plugin-mermaid-editor-v0.2.1/mermaid-editor-0.2.1.tgz",
+          "sha256": "33dbd43a1bdc0569498e4e1694522deb5b7b61ec41559bc33cf3933f5ae117f1",
+          "sizeBytes": 1649825,
+          "permissions": [
+            "commands.register",
+            "files.read",
+            "files.write",
+            "panels.register"
+          ]
         }
-      ]
+      ],
+      "icon": "workflow"
     },
     {
       "id": "@astera-app/playwright-testing",
@@ -210,8 +300,8 @@
       "official": true,
       "description": "List, run and read your project's own Playwright tests: results per test, screenshots and traces, the failed ones again, each run with its commit, and Chromium installed after you approve it.",
       "license": "Apache-2.0",
-      "sourceUrl": "https://github.com/parsingk/Astera/tree/plugin-playwright-testing-v0.1.0/plugins/playwright-testing",
-      "docsUrl": "https://github.com/parsingk/Astera/blob/plugin-playwright-testing-v0.1.0/plugins/playwright-testing/README.md",
+      "sourceUrl": "https://github.com/parsingk/Astera/tree/plugin-playwright-testing-v0.1.1/plugins/playwright-testing",
+      "docsUrl": "https://github.com/parsingk/Astera/blob/plugin-playwright-testing-v0.1.1/plugins/playwright-testing/README.md",
       "versions": [
         {
           "version": "0.1.0",
@@ -224,8 +314,21 @@
             "panels.register",
             "workspace.read"
           ]
+        },
+        {
+          "version": "0.1.1",
+          "asteraRange": ">=1.5.7",
+          "artifactUrl": "https://github.com/parsingk/Astera/releases/download/plugin-playwright-testing-v0.1.1/playwright-testing-0.1.1.tgz",
+          "sha256": "e9cbed943a7cf28435af15dfdba9eda4c542cf92419a190580ada59a4b3ed347",
+          "sizeBytes": 67177,
+          "permissions": [
+            "commands.register",
+            "panels.register",
+            "workspace.read"
+          ]
         }
-      ]
+      ],
+      "icon": "flask"
     },
     {
       "id": "@astera-app/sonarqube-check",
@@ -258,8 +361,8 @@
       "official": true,
       "description": "A completion check that fails a Task only on the vulnerable dependencies it brought, scanned by your own Trivy against a database you update on a press, with ignore entries honoured only when justified and dated.",
       "license": "Apache-2.0",
-      "sourceUrl": "https://github.com/parsingk/Astera/tree/plugin-trivy-check-v0.1.0/plugins/trivy-check",
-      "docsUrl": "https://github.com/parsingk/Astera/blob/plugin-trivy-check-v0.1.0/plugins/trivy-check/README.md",
+      "sourceUrl": "https://github.com/parsingk/Astera/tree/plugin-trivy-check-v0.1.1/plugins/trivy-check",
+      "docsUrl": "https://github.com/parsingk/Astera/blob/plugin-trivy-check-v0.1.1/plugins/trivy-check/README.md",
       "versions": [
         {
           "version": "0.1.0",
@@ -272,8 +375,21 @@
             "panels.register",
             "workspace.read"
           ]
+        },
+        {
+          "version": "0.1.1",
+          "asteraRange": ">=1.5.7",
+          "artifactUrl": "https://github.com/parsingk/Astera/releases/download/plugin-trivy-check-v0.1.1/trivy-check-0.1.1.tgz",
+          "sha256": "d38c1e936cbe0699230e3310223743f9bd9440144840613a43086a1b0cbe7e5a",
+          "sizeBytes": 43505,
+          "permissions": [
+            "commands.register",
+            "panels.register",
+            "workspace.read"
+          ]
         }
-      ]
+      ],
+      "icon": "shield-check"
     }
   ],
   "revoked": [],

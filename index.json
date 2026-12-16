@@ -29,8 +29,8 @@
       "official": true,
       "description": "Browse MySQL, PostgreSQL and Redis from your own connection profiles, run statements in a read-only transaction, approve the writes you mean, and save a masked summary for an agent.",
       "license": "Apache-2.0",
-      "sourceUrl": "https://github.com/parsingk/Astera/tree/plugin-database-explorer-v0.1.1/plugins/database-explorer",
-      "docsUrl": "https://github.com/parsingk/Astera/blob/plugin-database-explorer-v0.1.1/plugins/database-explorer/README.md",
+      "sourceUrl": "https://github.com/parsingk/Astera/tree/plugin-database-explorer-v0.1.2/plugins/database-explorer",
+      "docsUrl": "https://github.com/parsingk/Astera/blob/plugin-database-explorer-v0.1.2/plugins/database-explorer/README.md",
       "versions": [
         {
           "version": "0.1.0",
@@ -52,6 +52,20 @@
           "artifactUrl": "https://github.com/parsingk/Astera/releases/download/plugin-database-explorer-v0.1.1/database-explorer-0.1.1.tgz",
           "sha256": "bdf22bfbbdb79682c51f16b167bdf0fac1a5e405b4a0bd133f28c779dd48e9db",
           "sizeBytes": 1555505,
+          "permissions": [
+            "commands.register",
+            "files.read",
+            "files.write",
+            "panels.register",
+            "workspace.read"
+          ]
+        },
+        {
+          "version": "0.1.2",
+          "asteraRange": ">=1.5.7",
+          "artifactUrl": "https://github.com/parsingk/Astera/releases/download/plugin-database-explorer-v0.1.2/database-explorer-0.1.2.tgz",
+          "sha256": "2441f44e05d75f72c6e8a19976734bc558ccca30e47c9a0b8d08e8bf97334b0d",
+          "sizeBytes": 1557167,
           "permissions": [
             "commands.register",
             "files.read",
